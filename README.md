@@ -21,6 +21,8 @@ MCP server and CLI for discovering and extracting Google Street View 360° equir
 uv sync --python 3.12
 ```
 
+> **Note:** `streetlevel` transitively depends on `pyequilib`/`torch`, so the initial `uv sync` may download PyTorch (~2 GB with CUDA wheels on Linux). On CPU-only hosts, you can install CPU wheels via `uv sync --python 3.12 --extra-index-url https://download.pytorch.org/whl/cpu`.
+
 ## Running the MCP Server
 
 ```bash

@@ -3,6 +3,7 @@ name = "streetview-mcp"
 version = "0.1.0"
 description = "MCP server and CLI for scraping Google Street View panoramas, perspective crops, and area/path coverage"
 readme = "README.md"
+license = { file = "LICENSE" }
 requires-python = ">=3.11"
 dependencies = [
     "mcp>=1.6.0",
